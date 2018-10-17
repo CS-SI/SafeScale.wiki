@@ -1,4 +1,4 @@
 # SafeScale Demos
 
-- [Cluster creation](https://github.com/CS-SI/SafeScale/blob/develop/examples/Demos/Cluster_creation.mp4?raw=true) (note: the video is accelerated 1100%)
-- [Remote Desktop](https://github.com/CS-SI/SafeScale/blob/develop/examples/Demos/Remote_Desktop.mp4?raw=true)
+- [Cluster creation](https://github.com/CS-SI/SafeScale/blob/develop/examples/Demos/Cluster_creation.mp4) (note: the video is accelerated 1100%)
+- [Remote Desktop](https://github.com/CS-SI/SafeScale/blob/develop/examples/Demos/Remote_Desktop.mp4)
